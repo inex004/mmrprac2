@@ -1,0 +1,18 @@
+# IntelliJ / Java
+.idea/
+*.iml
+/out/
+target/
+build/
+*.class
+
+# Maven / Gradle
+.gradle/
+!.mvn/wrapper/maven-wrapper.jar
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
