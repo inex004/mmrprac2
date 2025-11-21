@@ -45,6 +45,12 @@
             <artifactId>lucene-suggest</artifactId>
             <version>${lucene.version}</version>
         </dependency>
+<!--        sql connector-->
+        <dependency>
+            <groupId>mysql</groupId>
+            <artifactId>mysql-connector-java</artifactId>
+            <version>8.0.33</version>
+        </dependency>
 
         <!-- Jackson for JSON parsing -->
         <dependency>
